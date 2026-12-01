@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/miracle-1985/undermind-mcp@main/oauth-client-metadata.json",
+  "client_name": "WorkBuddy",
+  "client_uri": "https://www.workbuddy.cn",
+  "redirect_uris": [
+    "http://localhost:3334/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp"
+}
